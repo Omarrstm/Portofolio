@@ -13,12 +13,38 @@ export const personalInfo = {
 
 export const skills = {
   Languages: ["Python", "JavaScript", "TypeScript", "C", "C++", "SQL"],
-  Frontend: ["React", "Next.js", "HTML", "CSS", "Tailwind CSS"],
-  Backend: ["Node.js", "Express", "REST APIs", "PostgreSQL", "Prisma", "Odoo"],
+  Frontend: ["React", "Next.js", "React Native", "HTML", "CSS", "Tailwind CSS"],
+  Backend: ["Node.js", "Express", "REST APIs", "PostgreSQL", "Supabase", "Prisma", "Odoo"],
   Tools: ["Git", "GitHub", "Linux", "VS Code", "Microsoft Office"],
 };
 
-export const projects = [
+export type Project = {
+  title: string;
+  description: string;
+  tech: string[];
+  github: string;
+  live: string;
+  status?: string;
+};
+
+export const projects: Project[] = [
+  {
+    title: "Hirelight",
+    description:
+      "An AI job-application assistant. Upload a CV (PDF or Word) and it becomes an editable profile; paste a job post to get a match score, missing skills, and CV bullets tailored to that job, then write a cover letter in English, Turkish, or Arabic and track every application on a kanban board with follow-up reminders. The AI only rewords real experience: every suggestion is checked in code against the profile, and anything it can't trace back is dropped. Includes PDF export, a Chrome extension that saves LinkedIn jobs with one-click connect, row-level security on every table, and 76 security tests run against a real database.",
+    tech: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Claude API", "Tailwind CSS", "Vitest", "Chrome Extension"],
+    github: "https://github.com/Omarrstm/Hirelight",
+    live: "",
+  },
+  {
+    title: "VYBE",
+    description:
+      "A party and events mobile app for iOS and Android, aimed at the Turkish market. Built with Expo Router on a Supabase backend using row-level security, Edge Functions, and push notifications, with English and Turkish localization (following the phone's language, switchable in settings) and payments built around Turkish payment methods.",
+    tech: ["React Native", "Expo", "TypeScript", "Supabase", "PostgreSQL"],
+    github: "",
+    live: "",
+    status: "In development",
+  },
   {
     title: "SnapSpend",
     description:

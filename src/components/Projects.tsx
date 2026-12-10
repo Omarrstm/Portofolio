@@ -33,20 +33,29 @@ export default function Projects() {
                   <div className="w-10 h-10 rounded-lg bg-violet-100 dark:bg-violet-900/30 flex items-center justify-center text-violet-600 dark:text-violet-400 font-bold text-lg">
                     {i + 1}
                   </div>
-                  <div className="flex gap-3 text-zinc-400 dark:text-zinc-500">
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="hover:text-violet-600 dark:hover:text-violet-400 transition-colors"
-                    >
-                      <FiGithub size={18} />
-                    </a>
+                  <div className="flex items-center gap-3 text-zinc-400 dark:text-zinc-500">
+                    {project.status && (
+                      <span className="text-xs font-mono px-2 py-1 rounded-md bg-violet-100 dark:bg-violet-900/30 text-violet-700 dark:text-violet-300">
+                        {project.status}
+                      </span>
+                    )}
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`${project.title} on GitHub`}
+                        className="hover:text-violet-600 dark:hover:text-violet-400 transition-colors"
+                      >
+                        <FiGithub size={18} />
+                      </a>
+                    )}
                     {project.live && (
                       <a
                         href={project.live}
                         target="_blank"
                         rel="noopener noreferrer"
+                        aria-label={`${project.title} live demo`}
                         className="hover:text-violet-600 dark:hover:text-violet-400 transition-colors"
                       >
                         <FiExternalLink size={18} />
