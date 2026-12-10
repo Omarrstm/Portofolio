@@ -25,6 +25,8 @@ export type Project = {
   github: string;
   live: string;
   status?: string;
+  /** Screenshot path under /public, e.g. "/projects/hirelight.webp" (16:10). */
+  image?: string;
 };
 
 export const projects: Project[] = [
@@ -35,6 +37,7 @@ export const projects: Project[] = [
     tech: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Claude API", "Tailwind CSS", "Vitest", "Chrome Extension"],
     github: "https://github.com/Omarrstm/Hirelight",
     live: "",
+    image: "/projects/hirelight.webp",
   },
   {
     title: "VYBE",
@@ -44,14 +47,7 @@ export const projects: Project[] = [
     github: "",
     live: "",
     status: "In development",
-  },
-  {
-    title: "SnapSpend",
-    description:
-      "An offline, on-device expense tracker for Android. Snap a photo of a receipt and on-device OCR (Google ML Kit) parses the merchant, total, and date into an editable form — no cloud API, no account, no network connection required. Full expense history with category filtering and a stats screen breaking down spending by category and month, all backed by local SQLite storage. Covered by Jest unit tests for the receipt-parsing heuristic, with GitHub Actions CI on every push.",
-    tech: ["React Native", "Expo", "TypeScript", "SQLite", "ML Kit", "Jest"],
-    github: "https://github.com/Omarrstm/snapspend",
-    live: "",
+    image: "/projects/vybe.webp",
   },
   {
     title: "FitFork",
@@ -60,6 +56,7 @@ export const projects: Project[] = [
     tech: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "NextAuth", "Vitest", "Tailwind CSS"],
     github: "https://github.com/Omarrstm/FitFork",
     live: "https://fitfork-ochre.vercel.app",
+    image: "/projects/fitfork.webp",
   },
   {
     title: "TheTouristGuide",
@@ -68,6 +65,7 @@ export const projects: Project[] = [
     tech: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Tailwind CSS", "Leaflet"],
     github: "https://github.com/Omarrstm/TheTouristGuide",
     live: "https://the-tourist-guide.vercel.app",
+    image: "/projects/thetouristguide.webp",
   },
   {
     title: "Gym Tracker",
@@ -76,6 +74,7 @@ export const projects: Project[] = [
     tech: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Tailwind CSS", "Resend"],
     github: "https://github.com/Omarrstm/Gym-tracker",
     live: "https://gym-tracker-chi-tawny.vercel.app",
+    image: "/projects/gym-tracker.webp",
   },
 ];
 
