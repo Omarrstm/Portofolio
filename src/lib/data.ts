@@ -40,6 +40,16 @@ export const projects: Project[] = [
     image: "/projects/hirelight.webp",
   },
   {
+    title: "Gezo",
+    description:
+      "A social mobile app that keeps every restaurant, café, and bar you go to. Check in with photos, ratings, and dishes, follow where friends go, settle on a place with group polls that also work from a web link, and look back on it all with passport stamps, streaks, and a yearly Wrapped. Runs on Supabase with row-level security on all 27 tables. Check-ins only count toward streaks and ranks once GPS or the photo's location confirms the visit, that position is never stored, and the friends feed went from about 3 s to 9 ms on a test database of 120,000 visits. Available in English and Turkish.",
+    tech: ["React Native", "Expo", "TypeScript", "Supabase", "PostgreSQL", "PostGIS", "OpenStreetMap"],
+    github: "",
+    live: "https://gezo.vercel.app",
+    status: "In development",
+    image: "/projects/gezo.webp",
+  },
+  {
     title: "VYBE",
     description:
       "A party and events mobile app for iOS and Android, aimed at the Turkish market. Built with Expo Router on a Supabase backend using row-level security, Edge Functions, and push notifications, with English and Turkish localization (following the phone's language, switchable in settings) and payments built around Turkish payment methods.",
