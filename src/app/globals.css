@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* dark: follows the site's theme toggle (.dark on <html>), not the visitor's computer setting */
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
   --background: #fdfcfb;
   --foreground: #1c1917;
